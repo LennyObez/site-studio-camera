@@ -1,0 +1,46 @@
+# OS and editors
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
+
+# PHP and Composer
+/vendor/
+.phpunit.result.cache
+.phpunit.cache/
+.phpstan.cache/
+.psalm/
+.psalm-cache/
+*.log
+
+# Runtime
+/bootstrap/cache/
+/storage/
+/var/
+tmp/
+.cache/
+
+# Node and tooling
+node_modules/
+dist/
+build/
+coverage/
+.eslintcache
+.prettier-cache
+.qodana/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Cache files
+.php-cs-fixer.cache
+.deptrac.cache
+
+# Internal
+CLAUDE.md
+.claude/
+docs/internal/
